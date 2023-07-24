@@ -30,3 +30,5 @@
     - [Cashflows US](Energy-Portfolio-Manager/Inputs/US_CF_Report_20-22.xlsx "Cashflows US")
     - [Overview Windpark Operators](Energy-Portfolio-Manager/Inputs/Windparkbetreiber_Übersicht.xlsx "Overview Windpark Operators")
     - [Overview Windpark](Energy-Portfolio-Manager/Inputs/Windparks.xlsx "Overview Windparks")
+10. **Can you share current Input Ouput Schemes / Reports? Please provide files.**
+    - [Cashflow Report](Energy-Portfolio-Manager/Outputs/Cashfow_Report_Output.xlsx "Cashflow Report")

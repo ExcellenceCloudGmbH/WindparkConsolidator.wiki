@@ -1,0 +1,21 @@
+{
+  "Windparks": {
+    "Windpark": "string",
+    "Windparkbetreiber": "string",
+    "Erzeugung": "number"
+  },
+  "Windparkbetreiber": {
+    "Country": "string",
+    "Number_of_Windparks": "number",
+    "Year": "number",
+    "Investment": "number",
+    "Mitarbeiter": "number",
+    "Fläche": "number"
+  },
+  "Cashflow_Report": {
+    "ID": "number",
+    "Windparkbetreiber": "string",
+    "Year": "number",
+    "Cashflow": "number"
+  }
+}
