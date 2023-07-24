@@ -23,3 +23,10 @@
 
 8. **What additional features or enhancements would you like to see in the application in the future?**
     - "I'd love to see more advanced forecasting capabilities using machine learning or AI. Real-time updates or alerts for significant financial changes would also be beneficial. Lastly, a feature for tracking historical changes in the data could provide valuable insights for our analysis and planning."
+
+9. **Can you share current Input Schemes / Connections? Please provide files.**
+    - [Cashflows China](Energy-Portfolio-Manager/Inputs/C_CF_Report_20-22.xlsx "Cashflows China")
+    - [Cashflows Germany](Energy-Portfolio-Manager/Inputs/DE_CF_Report_20-22.xlsx "Cashflows Germany")
+    - [Cashflows US](Energy-Portfolio-Manager/Inputs/US_CF_Report_20-22.xlsx "Cashflows US")
+    - [Overview Windpark Operators](Energy-Portfolio-Manager/Inputs/Windparkbetreiber_Übersicht.xlsx "Overview Windpark Operators")
+    - [Overview Windpark](Energy-Portfolio-Manager/Inputs/Windparks.xlsx "Overview Windparks")
