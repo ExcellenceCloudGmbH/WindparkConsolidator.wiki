@@ -1,6 +1,3 @@
-Here is the JSON object representing the Django data models for the WindparkConsolidation tool:
-
-```json
 {
   "models": [
     {
@@ -129,5 +126,3 @@ Here is the JSON object representing the Django data models for the WindparkCons
     }
   ]
 }
-```
-This JSON object represents the Django data models for the Account, Transaction, Quarter, and Report classes. Each class has its own settings and columns, and the Quarter and Report classes have upload and calculation comments, respectively.
